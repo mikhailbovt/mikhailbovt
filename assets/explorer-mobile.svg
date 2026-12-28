@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="106" viewBox="0 0 440 106" role="img" aria-labelledby="title desc">
+<title id="title">Research Explorer</title><desc id="desc">C:\Users\mikhailbovt\Projects    /    4 objects</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="440" height="106" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="10" width="416" height="86" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 95V10H427" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 95H427V10" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 94V11H426" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 94H426V11" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="13" width="410" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 17) scale(0.5625)" shape-rendering="crispEdges">
+<path d="M1 7H13L17 11H29V29H1Z" fill="#b28700" stroke="#111111" stroke-width="1" />
+<path d="M2 8H12L16 12H28V27H2Z" fill="#fff3a3" />
+<path d="M2 14H31L27 29H1Z" fill="#ffdf75" stroke="#836618" stroke-width="1" />
+<path d="M3 15H29" fill="none" stroke="#fffbd4" stroke-width="1" />
+</g>
+<text x="45" y="33" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >Research Explorer</text>
+<rect x="356" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M356 34V17H375" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M356 34H375V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 33V18H374" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 33H374V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="361" y="29" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="378" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M378 34V17H397" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M378 34H397V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 33V18H396" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 33H396V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="383" y="21" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="383" y="21" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="400" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M400 34V17H419" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M400 34H419V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 33V18H418" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 33H418V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M406 21l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<text x="28" y="74" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >C:\Users\mikhailbovt\Projects    /    4 objects</text>
+</svg>

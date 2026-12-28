@@ -1,0 +1,1555 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="484" viewBox="0 0 440 484" role="img" aria-labelledby="title desc">
+<title id="title">Disk Defragmenter - contribution calendar</title><desc id="desc">Each block is one actual day of GitHub activity.</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="440" height="484" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="10" width="416" height="464" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 473V10H427" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 473H427V10" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 472V11H426" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 472H426V11" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="13" width="410" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 17) scale(0.5625)" shape-rendering="crispEdges">
+<rect x="2" y="2" width="28" height="28" fill="#e5decb" shape-rendering="crispEdges" />
+<path d="M2 29V2H29" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M2 29H29V2" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 28V3H28" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 28H28V3" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="6" y="3" width="18" height="10" fill="#7692a7" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="18" y="5" width="4" height="6" fill="#dce6e8" shape-rendering="crispEdges" />
+<rect x="6" y="17" width="20" height="12" fill="#ffffff" stroke="#808080" stroke-width="1" shape-rendering="crispEdges" />
+<path d="M9 20H23" fill="none" stroke="#99a0a4" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M9 23H23" fill="none" stroke="#99a0a4" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M9 26H23" fill="none" stroke="#99a0a4" stroke-width="1" shape-rendering="crispEdges"/>
+</g>
+<text x="45" y="33" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >Disk Defragmenter</text>
+<rect x="356" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M356 34V17H375" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M356 34H375V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 33V18H374" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 33H374V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="361" y="29" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="378" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M378 34V17H397" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M378 34H397V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 33V18H396" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 33H396V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="383" y="21" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="383" y="21" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="400" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M400 34V17H419" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M400 34H419V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 33V18H418" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 33H418V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M406 21l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<text x="27" y="61" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >File    View    Help</text>
+<path d="M17 69H422" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M17 70H422" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="17" y="447" width="406" height="22" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M17 468V447H422" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M17 468H422V447" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M18 467V448H421" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M18 467H421V448" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="25" y="463" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >111 active days   |   Snapshot: 28 Dec 2026</text>
+<text x="29" y="98" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >Optimising drive C:\Contributions</text>
+<rect x="28" y="122" width="384" height="126" fill="#ffffff" shape-rendering="crispEdges" />
+<path d="M28 247V122H411" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 247H411V122" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 246V123H410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 246H410V123" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<g><title>2025-12-28: 3 contributions</title>
+<rect x="66" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 153H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2025-12-29: 0 contributions</title>
+<rect x="66" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 165H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2025-12-30: 6 contributions</title>
+<rect x="66" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 177H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2025-12-31: 0 contributions</title>
+<rect x="66" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 189H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-01: 0 contributions</title>
+<rect x="66" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 201H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-02: 2 contributions</title>
+<rect x="66" y="212" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 213H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-03: 6 contributions</title>
+<rect x="66" y="224" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 225H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="78" y="142" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Jan</text>
+<g><title>2026-01-04: 14 contributions</title>
+<rect x="78" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 153H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-05: 0 contributions</title>
+<rect x="78" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 165H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-06: 0 contributions</title>
+<rect x="78" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 177H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-07: 0 contributions</title>
+<rect x="78" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 189H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-08: 0 contributions</title>
+<rect x="78" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 201H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-09: 0 contributions</title>
+<rect x="78" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 213H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-10: 0 contributions</title>
+<rect x="78" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 225H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-11: 0 contributions</title>
+<rect x="90" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 153H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-12: 4 contributions</title>
+<rect x="90" y="164" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 165H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-13: 0 contributions</title>
+<rect x="90" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 177H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-14: 4 contributions</title>
+<rect x="90" y="188" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 189H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-15: 0 contributions</title>
+<rect x="90" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 201H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-16: 0 contributions</title>
+<rect x="90" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 213H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-17: 0 contributions</title>
+<rect x="90" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 225H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-18: 0 contributions</title>
+<rect x="102" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 153H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-19: 0 contributions</title>
+<rect x="102" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 165H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-20: 2 contributions</title>
+<rect x="102" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 177H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-21: 0 contributions</title>
+<rect x="102" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 189H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-22: 0 contributions</title>
+<rect x="102" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 201H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-23: 0 contributions</title>
+<rect x="102" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 213H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-24: 0 contributions</title>
+<rect x="102" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 225H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-25: 0 contributions</title>
+<rect x="114" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 153H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-26: 0 contributions</title>
+<rect x="114" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 165H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-27: 0 contributions</title>
+<rect x="114" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 177H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-28: 0 contributions</title>
+<rect x="114" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 189H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-29: 0 contributions</title>
+<rect x="114" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 201H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-30: 0 contributions</title>
+<rect x="114" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 213H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-01-31: 0 contributions</title>
+<rect x="114" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 225H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="126" y="142" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Feb</text>
+<g><title>2026-02-01: 6 contributions</title>
+<rect x="126" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 153H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-02: 3 contributions</title>
+<rect x="126" y="164" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 165H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-03: 3 contributions</title>
+<rect x="126" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 177H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-04: 2 contributions</title>
+<rect x="126" y="188" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 189H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-05: 0 contributions</title>
+<rect x="126" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 201H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-06: 0 contributions</title>
+<rect x="126" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 213H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-07: 0 contributions</title>
+<rect x="126" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 225H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-08: 0 contributions</title>
+<rect x="138" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 153H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-09: 0 contributions</title>
+<rect x="138" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 165H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-10: 0 contributions</title>
+<rect x="138" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 177H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-11: 0 contributions</title>
+<rect x="138" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 189H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-12: 0 contributions</title>
+<rect x="138" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 201H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-13: 0 contributions</title>
+<rect x="138" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 213H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-14: 0 contributions</title>
+<rect x="138" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 225H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-15: 0 contributions</title>
+<rect x="150" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 153H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-16: 0 contributions</title>
+<rect x="150" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 165H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-17: 0 contributions</title>
+<rect x="150" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 177H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-18: 0 contributions</title>
+<rect x="150" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 189H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-19: 0 contributions</title>
+<rect x="150" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 201H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-20: 0 contributions</title>
+<rect x="150" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 213H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-21: 0 contributions</title>
+<rect x="150" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 225H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-22: 0 contributions</title>
+<rect x="162" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 153H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-23: 0 contributions</title>
+<rect x="162" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 165H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-24: 0 contributions</title>
+<rect x="162" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 177H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-25: 0 contributions</title>
+<rect x="162" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 189H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-26: 0 contributions</title>
+<rect x="162" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 201H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-27: 0 contributions</title>
+<rect x="162" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 213H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-02-28: 0 contributions</title>
+<rect x="162" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 225H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="174" y="142" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Mar</text>
+<g><title>2026-03-01: 0 contributions</title>
+<rect x="174" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 153H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-02: 0 contributions</title>
+<rect x="174" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 165H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-03: 7 contributions</title>
+<rect x="174" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 177H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-04: 3 contributions</title>
+<rect x="174" y="188" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 189H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-05: 0 contributions</title>
+<rect x="174" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 201H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-06: 3 contributions</title>
+<rect x="174" y="212" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 213H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-07: 0 contributions</title>
+<rect x="174" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 225H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-08: 0 contributions</title>
+<rect x="186" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 153H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-09: 1 contributions</title>
+<rect x="186" y="164" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 165H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-10: 0 contributions</title>
+<rect x="186" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 177H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-11: 0 contributions</title>
+<rect x="186" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 189H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-12: 0 contributions</title>
+<rect x="186" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 201H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-13: 0 contributions</title>
+<rect x="186" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 213H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-14: 0 contributions</title>
+<rect x="186" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 225H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-15: 0 contributions</title>
+<rect x="198" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 153H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-16: 0 contributions</title>
+<rect x="198" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 165H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-17: 0 contributions</title>
+<rect x="198" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 177H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-18: 3 contributions</title>
+<rect x="198" y="188" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 189H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-19: 0 contributions</title>
+<rect x="198" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 201H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-20: 0 contributions</title>
+<rect x="198" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 213H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-21: 0 contributions</title>
+<rect x="198" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 225H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-22: 0 contributions</title>
+<rect x="210" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 153H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-23: 1 contributions</title>
+<rect x="210" y="164" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 165H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-24: 5 contributions</title>
+<rect x="210" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 177H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-25: 1 contributions</title>
+<rect x="210" y="188" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 189H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-26: 1 contributions</title>
+<rect x="210" y="200" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 201H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-27: 1 contributions</title>
+<rect x="210" y="212" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 213H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-28: 2 contributions</title>
+<rect x="210" y="224" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 225H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-29: 0 contributions</title>
+<rect x="222" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 153H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-30: 0 contributions</title>
+<rect x="222" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 165H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-03-31: 0 contributions</title>
+<rect x="222" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 177H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-01: 0 contributions</title>
+<rect x="222" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 189H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-02: 0 contributions</title>
+<rect x="222" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 201H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-03: 0 contributions</title>
+<rect x="222" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 213H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-04: 0 contributions</title>
+<rect x="222" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 225H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="234" y="142" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Apr</text>
+<g><title>2026-04-05: 0 contributions</title>
+<rect x="234" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 153H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-06: 0 contributions</title>
+<rect x="234" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 165H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-07: 0 contributions</title>
+<rect x="234" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 177H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-08: 0 contributions</title>
+<rect x="234" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 189H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-09: 0 contributions</title>
+<rect x="234" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 201H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-10: 0 contributions</title>
+<rect x="234" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 213H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-11: 0 contributions</title>
+<rect x="234" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 225H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-12: 0 contributions</title>
+<rect x="246" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 153H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-13: 0 contributions</title>
+<rect x="246" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 165H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-14: 0 contributions</title>
+<rect x="246" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 177H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-15: 0 contributions</title>
+<rect x="246" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 189H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-16: 0 contributions</title>
+<rect x="246" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 201H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-17: 0 contributions</title>
+<rect x="246" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 213H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-18: 0 contributions</title>
+<rect x="246" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 225H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-19: 2 contributions</title>
+<rect x="258" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 153H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-20: 0 contributions</title>
+<rect x="258" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 165H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-21: 0 contributions</title>
+<rect x="258" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 177H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-22: 0 contributions</title>
+<rect x="258" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 189H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-23: 0 contributions</title>
+<rect x="258" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 201H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-24: 0 contributions</title>
+<rect x="258" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 213H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-25: 0 contributions</title>
+<rect x="258" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 225H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-26: 0 contributions</title>
+<rect x="270" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 153H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-27: 0 contributions</title>
+<rect x="270" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 165H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-28: 0 contributions</title>
+<rect x="270" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 177H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-29: 0 contributions</title>
+<rect x="270" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 189H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-04-30: 0 contributions</title>
+<rect x="270" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 201H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-01: 0 contributions</title>
+<rect x="270" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 213H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-02: 0 contributions</title>
+<rect x="270" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 225H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="282" y="142" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >May</text>
+<g><title>2026-05-03: 0 contributions</title>
+<rect x="282" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 153H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-04: 0 contributions</title>
+<rect x="282" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 165H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-05: 0 contributions</title>
+<rect x="282" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 177H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-06: 0 contributions</title>
+<rect x="282" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 189H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-07: 0 contributions</title>
+<rect x="282" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 201H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-08: 0 contributions</title>
+<rect x="282" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 213H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-09: 0 contributions</title>
+<rect x="282" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 225H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-10: 0 contributions</title>
+<rect x="294" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 153H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-11: 0 contributions</title>
+<rect x="294" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 165H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-12: 0 contributions</title>
+<rect x="294" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 177H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-13: 0 contributions</title>
+<rect x="294" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 189H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-14: 0 contributions</title>
+<rect x="294" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 201H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-15: 0 contributions</title>
+<rect x="294" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 213H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-16: 0 contributions</title>
+<rect x="294" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 225H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-17: 0 contributions</title>
+<rect x="306" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 153H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-18: 0 contributions</title>
+<rect x="306" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 165H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-19: 3 contributions</title>
+<rect x="306" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 177H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-20: 9 contributions</title>
+<rect x="306" y="188" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 189H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-21: 3 contributions</title>
+<rect x="306" y="200" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 201H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-22: 12 contributions</title>
+<rect x="306" y="212" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 213H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-23: 18 contributions</title>
+<rect x="306" y="224" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 225H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-24: 2 contributions</title>
+<rect x="318" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 153H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-25: 2 contributions</title>
+<rect x="318" y="164" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 165H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-26: 0 contributions</title>
+<rect x="318" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 177H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-27: 0 contributions</title>
+<rect x="318" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 189H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-28: 0 contributions</title>
+<rect x="318" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 201H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-29: 2 contributions</title>
+<rect x="318" y="212" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 213H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-05-30: 0 contributions</title>
+<rect x="318" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 225H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="330" y="142" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Jun</text>
+<g><title>2026-05-31: 0 contributions</title>
+<rect x="330" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 153H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-01: 0 contributions</title>
+<rect x="330" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 165H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-02: 0 contributions</title>
+<rect x="330" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 177H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-03: 0 contributions</title>
+<rect x="330" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 189H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-04: 2 contributions</title>
+<rect x="330" y="200" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 201H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-05: 0 contributions</title>
+<rect x="330" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 213H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-06: 0 contributions</title>
+<rect x="330" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 225H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-07: 0 contributions</title>
+<rect x="342" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 153H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-08: 0 contributions</title>
+<rect x="342" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 165H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-09: 0 contributions</title>
+<rect x="342" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 177H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-10: 0 contributions</title>
+<rect x="342" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 189H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-11: 0 contributions</title>
+<rect x="342" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 201H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-12: 0 contributions</title>
+<rect x="342" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 213H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-13: 0 contributions</title>
+<rect x="342" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 225H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-14: 24 contributions</title>
+<rect x="354" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 153H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-15: 0 contributions</title>
+<rect x="354" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 165H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-16: 0 contributions</title>
+<rect x="354" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 177H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-17: 0 contributions</title>
+<rect x="354" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 189H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-18: 1 contributions</title>
+<rect x="354" y="200" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 201H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-19: 0 contributions</title>
+<rect x="354" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 213H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-20: 0 contributions</title>
+<rect x="354" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 225H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-21: 0 contributions</title>
+<rect x="366" y="152" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 153H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-22: 0 contributions</title>
+<rect x="366" y="164" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 165H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-23: 2 contributions</title>
+<rect x="366" y="176" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 177H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-24: 0 contributions</title>
+<rect x="366" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 189H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-25: 0 contributions</title>
+<rect x="366" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 201H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-26: 0 contributions</title>
+<rect x="366" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 213H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-27: 0 contributions</title>
+<rect x="366" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 225H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-28: 9 contributions</title>
+<rect x="378" y="152" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 153H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-29: 3 contributions</title>
+<rect x="378" y="164" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 165H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-06-30: 0 contributions</title>
+<rect x="378" y="176" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 177H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-01: 0 contributions</title>
+<rect x="378" y="188" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 189H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-02: 0 contributions</title>
+<rect x="378" y="200" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 201H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-03: 0 contributions</title>
+<rect x="378" y="212" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 213H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-04: 0 contributions</title>
+<rect x="378" y="224" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M379 225H386" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="56" y="173" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve" >Mon</text>
+<text x="56" y="197" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve" >Wed</text>
+<text x="56" y="221" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve" >Fri</text>
+<rect x="28" y="264" width="384" height="126" fill="#ffffff" shape-rendering="crispEdges" />
+<path d="M28 389V264H411" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 389H411V264" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 388V265H410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 388H410V265" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="66" y="284" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Jul</text>
+<g><title>2026-07-05: 0 contributions</title>
+<rect x="66" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 295H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-06: 0 contributions</title>
+<rect x="66" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 307H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-07: 1 contributions</title>
+<rect x="66" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 319H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-08: 0 contributions</title>
+<rect x="66" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 331H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-09: 1 contributions</title>
+<rect x="66" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 343H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-10: 0 contributions</title>
+<rect x="66" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 355H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-11: 0 contributions</title>
+<rect x="66" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M67 367H74" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-12: 0 contributions</title>
+<rect x="78" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 295H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-13: 0 contributions</title>
+<rect x="78" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 307H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-14: 0 contributions</title>
+<rect x="78" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 319H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-15: 0 contributions</title>
+<rect x="78" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 331H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-16: 0 contributions</title>
+<rect x="78" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 343H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-17: 0 contributions</title>
+<rect x="78" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 355H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-18: 2 contributions</title>
+<rect x="78" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M79 367H86" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-19: 3 contributions</title>
+<rect x="90" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 295H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-20: 0 contributions</title>
+<rect x="90" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 307H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-21: 5 contributions</title>
+<rect x="90" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 319H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-22: 0 contributions</title>
+<rect x="90" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 331H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-23: 0 contributions</title>
+<rect x="90" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 343H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-24: 0 contributions</title>
+<rect x="90" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 355H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-25: 1 contributions</title>
+<rect x="90" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M91 367H98" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-26: 6 contributions</title>
+<rect x="102" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 295H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-27: 13 contributions</title>
+<rect x="102" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 307H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-28: 9 contributions</title>
+<rect x="102" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 319H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-29: 5 contributions</title>
+<rect x="102" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 331H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-30: 23 contributions</title>
+<rect x="102" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 343H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-07-31: 27 contributions</title>
+<rect x="102" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 355H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-01: 0 contributions</title>
+<rect x="102" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M103 367H110" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="114" y="284" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Aug</text>
+<g><title>2026-08-02: 0 contributions</title>
+<rect x="114" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 295H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-03: 0 contributions</title>
+<rect x="114" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 307H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-04: 0 contributions</title>
+<rect x="114" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 319H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-05: 10 contributions</title>
+<rect x="114" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 331H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-06: 4 contributions</title>
+<rect x="114" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 343H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-07: 0 contributions</title>
+<rect x="114" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 355H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-08: 0 contributions</title>
+<rect x="114" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M115 367H122" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-09: 0 contributions</title>
+<rect x="126" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 295H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-10: 0 contributions</title>
+<rect x="126" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 307H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-11: 0 contributions</title>
+<rect x="126" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 319H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-12: 1 contributions</title>
+<rect x="126" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 331H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-13: 5 contributions</title>
+<rect x="126" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 343H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-14: 0 contributions</title>
+<rect x="126" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 355H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-15: 0 contributions</title>
+<rect x="126" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M127 367H134" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-16: 0 contributions</title>
+<rect x="138" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 295H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-17: 0 contributions</title>
+<rect x="138" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 307H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-18: 0 contributions</title>
+<rect x="138" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 319H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-19: 0 contributions</title>
+<rect x="138" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 331H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-20: 0 contributions</title>
+<rect x="138" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 343H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-21: 1 contributions</title>
+<rect x="138" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 355H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-22: 19 contributions</title>
+<rect x="138" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M139 367H146" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-23: 0 contributions</title>
+<rect x="150" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 295H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-24: 2 contributions</title>
+<rect x="150" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 307H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-25: 2 contributions</title>
+<rect x="150" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 319H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-26: 4 contributions</title>
+<rect x="150" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 331H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-27: 1 contributions</title>
+<rect x="150" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 343H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-28: 0 contributions</title>
+<rect x="150" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 355H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-29: 0 contributions</title>
+<rect x="150" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M151 367H158" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-30: 2 contributions</title>
+<rect x="162" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 295H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-08-31: 0 contributions</title>
+<rect x="162" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 307H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-01: 2 contributions</title>
+<rect x="162" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 319H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-02: 0 contributions</title>
+<rect x="162" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 331H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-03: 0 contributions</title>
+<rect x="162" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 343H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-04: 0 contributions</title>
+<rect x="162" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 355H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-05: 2 contributions</title>
+<rect x="162" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M163 367H170" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="174" y="284" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Sep</text>
+<g><title>2026-09-06: 2 contributions</title>
+<rect x="174" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 295H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-07: 0 contributions</title>
+<rect x="174" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 307H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-08: 0 contributions</title>
+<rect x="174" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 319H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-09: 0 contributions</title>
+<rect x="174" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 331H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-10: 1 contributions</title>
+<rect x="174" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 343H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-11: 0 contributions</title>
+<rect x="174" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 355H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-12: 0 contributions</title>
+<rect x="174" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M175 367H182" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-13: 0 contributions</title>
+<rect x="186" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 295H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-14: 0 contributions</title>
+<rect x="186" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 307H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-15: 0 contributions</title>
+<rect x="186" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 319H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-16: 0 contributions</title>
+<rect x="186" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 331H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-17: 0 contributions</title>
+<rect x="186" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 343H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-18: 0 contributions</title>
+<rect x="186" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 355H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-19: 1 contributions</title>
+<rect x="186" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M187 367H194" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-20: 38 contributions</title>
+<rect x="198" y="294" width="10" height="10" fill="#67b6ce" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 295H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-21: 5 contributions</title>
+<rect x="198" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 307H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-22: 0 contributions</title>
+<rect x="198" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 319H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-23: 0 contributions</title>
+<rect x="198" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 331H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-24: 0 contributions</title>
+<rect x="198" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 343H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-25: 0 contributions</title>
+<rect x="198" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 355H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-26: 3 contributions</title>
+<rect x="198" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M199 367H206" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-27: 0 contributions</title>
+<rect x="210" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 295H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-28: 0 contributions</title>
+<rect x="210" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 307H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-29: 0 contributions</title>
+<rect x="210" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 319H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-09-30: 10 contributions</title>
+<rect x="210" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 331H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-01: 0 contributions</title>
+<rect x="210" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 343H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-02: 0 contributions</title>
+<rect x="210" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 355H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-03: 1 contributions</title>
+<rect x="210" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M211 367H218" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="222" y="284" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Oct</text>
+<g><title>2026-10-04: 6 contributions</title>
+<rect x="222" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 295H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-05: 0 contributions</title>
+<rect x="222" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 307H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-06: 0 contributions</title>
+<rect x="222" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 319H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-07: 2 contributions</title>
+<rect x="222" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 331H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-08: 0 contributions</title>
+<rect x="222" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 343H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-09: 14 contributions</title>
+<rect x="222" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 355H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-10: 1 contributions</title>
+<rect x="222" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M223 367H230" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-11: 0 contributions</title>
+<rect x="234" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 295H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-12: 28 contributions</title>
+<rect x="234" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 307H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-13: 2 contributions</title>
+<rect x="234" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 319H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-14: 7 contributions</title>
+<rect x="234" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 331H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-15: 18 contributions</title>
+<rect x="234" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 343H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-16: 23 contributions</title>
+<rect x="234" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 355H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-17: 15 contributions</title>
+<rect x="234" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M235 367H242" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-18: 0 contributions</title>
+<rect x="246" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 295H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-19: 0 contributions</title>
+<rect x="246" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 307H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-20: 0 contributions</title>
+<rect x="246" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 319H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-21: 0 contributions</title>
+<rect x="246" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 331H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-22: 0 contributions</title>
+<rect x="246" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 343H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-23: 2 contributions</title>
+<rect x="246" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 355H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-24: 6 contributions</title>
+<rect x="246" y="366" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M247 367H254" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-25: 1 contributions</title>
+<rect x="258" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 295H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-26: 4 contributions</title>
+<rect x="258" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 307H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-27: 2 contributions</title>
+<rect x="258" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 319H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-28: 6 contributions</title>
+<rect x="258" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 331H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-29: 0 contributions</title>
+<rect x="258" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 343H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-30: 0 contributions</title>
+<rect x="258" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 355H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-10-31: 0 contributions</title>
+<rect x="258" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M259 367H266" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="270" y="284" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Nov</text>
+<g><title>2026-11-01: 1 contributions</title>
+<rect x="270" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 295H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-02: 2 contributions</title>
+<rect x="270" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 307H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-03: 2 contributions</title>
+<rect x="270" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 319H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-04: 0 contributions</title>
+<rect x="270" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 331H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-05: 1 contributions</title>
+<rect x="270" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 343H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-06: 0 contributions</title>
+<rect x="270" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 355H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-07: 0 contributions</title>
+<rect x="270" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M271 367H278" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-08: 0 contributions</title>
+<rect x="282" y="294" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 295H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-09: 0 contributions</title>
+<rect x="282" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 307H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-10: 0 contributions</title>
+<rect x="282" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 319H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-11: 0 contributions</title>
+<rect x="282" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 331H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-12: 0 contributions</title>
+<rect x="282" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 343H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-13: 14 contributions</title>
+<rect x="282" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 355H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-14: 63 contributions</title>
+<rect x="282" y="366" width="10" height="10" fill="#2186aa" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M283 367H290" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-15: 60 contributions</title>
+<rect x="294" y="294" width="10" height="10" fill="#67b6ce" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 295H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-16: 43 contributions</title>
+<rect x="294" y="306" width="10" height="10" fill="#67b6ce" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 307H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-17: 8 contributions</title>
+<rect x="294" y="318" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 319H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-18: 18 contributions</title>
+<rect x="294" y="330" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 331H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-19: 0 contributions</title>
+<rect x="294" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 343H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-20: 11 contributions</title>
+<rect x="294" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 355H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-21: 44 contributions</title>
+<rect x="294" y="366" width="10" height="10" fill="#67b6ce" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M295 367H302" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-22: 9 contributions</title>
+<rect x="306" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 295H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-23: 0 contributions</title>
+<rect x="306" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 307H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-24: 0 contributions</title>
+<rect x="306" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 319H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-25: 0 contributions</title>
+<rect x="306" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 331H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-26: 8 contributions</title>
+<rect x="306" y="342" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 343H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-27: 0 contributions</title>
+<rect x="306" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 355H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-28: 0 contributions</title>
+<rect x="306" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M307 367H314" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-29: 1 contributions</title>
+<rect x="318" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 295H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-11-30: 0 contributions</title>
+<rect x="318" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 307H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-01: 0 contributions</title>
+<rect x="318" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 319H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-02: 0 contributions</title>
+<rect x="318" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 331H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-03: 0 contributions</title>
+<rect x="318" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 343H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-04: 0 contributions</title>
+<rect x="318" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 355H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-05: 0 contributions</title>
+<rect x="318" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M319 367H326" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="330" y="284" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Dec</text>
+<g><title>2026-12-06: 11 contributions</title>
+<rect x="330" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 295H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-07: 15 contributions</title>
+<rect x="330" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 307H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-08: 0 contributions</title>
+<rect x="330" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 319H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-09: 0 contributions</title>
+<rect x="330" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 331H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-10: 0 contributions</title>
+<rect x="330" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 343H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-11: 10 contributions</title>
+<rect x="330" y="354" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 355H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-12: 120 contributions</title>
+<rect x="330" y="366" width="10" height="10" fill="#064b81" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M331 367H338" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-13: 67 contributions</title>
+<rect x="342" y="294" width="10" height="10" fill="#2186aa" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 295H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-14: 1 contributions</title>
+<rect x="342" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 307H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-15: 0 contributions</title>
+<rect x="342" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 319H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-16: 0 contributions</title>
+<rect x="342" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 331H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-17: 0 contributions</title>
+<rect x="342" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 343H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-18: 0 contributions</title>
+<rect x="342" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 355H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-19: 0 contributions</title>
+<rect x="342" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M343 367H350" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-20: 4 contributions</title>
+<rect x="354" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 295H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-21: 0 contributions</title>
+<rect x="354" y="306" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 307H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-22: 0 contributions</title>
+<rect x="354" y="318" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 319H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-23: 0 contributions</title>
+<rect x="354" y="330" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 331H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-24: 0 contributions</title>
+<rect x="354" y="342" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 343H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-25: 0 contributions</title>
+<rect x="354" y="354" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 355H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-26: 0 contributions</title>
+<rect x="354" y="366" width="10" height="10" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M355 367H362" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-27: 7 contributions</title>
+<rect x="366" y="294" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 295H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<g><title>2026-12-28: 1 contributions</title>
+<rect x="366" y="306" width="10" height="10" fill="#b8dce6" stroke="#376e83" stroke-width="0.5" shape-rendering="crispEdges" />
+<path d="M367 307H374" fill="none" stroke="#ffffff" stroke-width="0.5" shape-rendering="crispEdges"/>
+</g>
+<text x="56" y="315" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve" >Mon</text>
+<text x="56" y="339" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve" >Wed</text>
+<text x="56" y="363" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" xml:space="preserve" >Fri</text>
+<text x="29" y="418" fill="#444444" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve" >Less</text>
+<rect x="66" y="407" width="12" height="12" fill="#e4e5e1" stroke="#b5b6b0" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="83" y="407" width="12" height="12" fill="#b8dce6" stroke="#b5b6b0" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="100" y="407" width="12" height="12" fill="#67b6ce" stroke="#b5b6b0" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="117" y="407" width="12" height="12" fill="#2186aa" stroke="#b5b6b0" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="134" y="407" width="12" height="12" fill="#064b81" stroke="#b5b6b0" stroke-width="1" shape-rendering="crispEdges" />
+<text x="160" y="418" fill="#444444" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve" >More</text>
+<text x="410" y="418" fill="#444444" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >1 block = 1 day</text>
+<text x="29" y="439" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve" >28 Dec 2025 - 28 Dec 2026</text>
+</svg>

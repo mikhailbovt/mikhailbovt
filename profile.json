@@ -1,0 +1,54 @@
+{
+  "username": "mikhailbovt",
+  "name": "Mikhail Bovt",
+  "role": "AI Engineer / Data Scientist / Independent Researcher",
+  "bio": ["I build memory architectures, research tools and practical AI systems."],
+  "status": "Open to research & engineering opportunities",
+  "theme": "classic",
+  "projects": [
+    {
+      "name": "IPOM",
+      "subtitle": "Intervention-Preserving Operator Memory",
+      "description": "Neural memory with recurrent state and explicit intervention boundaries.",
+      "url": "https://github.com/mikhailbovt/IPOM",
+      "icon": "memory",
+      "tags": ["Python", "PyTorch", "Memory research"]
+    },
+    {
+      "name": "EvoGenesis",
+      "subtitle": "Computational biology",
+      "description": "Reconstructing damaged protein-coding genes with biological constraints.",
+      "url": "https://evogenesis.bio/",
+      "icon": "dna",
+      "tags": ["Genomics", "Reconstruction", "Research"]
+    },
+    {
+      "name": "StillWatch",
+      "subtitle": "Local-first computer vision",
+      "description": "Camera event monitoring in Rust, with desktop and mobile companions.",
+      "url": "https://github.com/mikhailbovt/StillWatch-Next",
+      "icon": "camera",
+      "tags": ["Rust", "ONNX", "Local inference"]
+    },
+    {
+      "name": "Vyach",
+      "subtitle": "Meetings, remembered",
+      "description": "Discord transcripts, summaries, decisions and source-backed Q&A.",
+      "url": "https://vyach.app/",
+      "icon": "chat",
+      "tags": ["Speech", "Meetings", "RAG"]
+    }
+  ],
+  "stack": [
+    {"name": "Languages", "items": ["Python", "Rust", "Go", "TypeScript"]},
+    {"name": "AI & research", "items": ["PyTorch", "ONNX", "pandas"]},
+    {"name": "Web & data", "items": ["Next.js", "PostgreSQL", "Qdrant"]},
+    {"name": "Infrastructure", "items": ["Docker", "Linux", "Cloudflare"]}
+  ],
+  "links": [
+    {"label": "Website", "url": "https://mikhailbovt.com/", "icon": "globe"},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/mikhail-bovt/", "icon": "network"},
+    {"label": "ORCID", "url": "https://orcid.org/0009-0008-2966-6283", "icon": "info"},
+    {"label": "Email", "url": "mailto:tripsov@gmail.com", "icon": "mail"}
+  ]
+}

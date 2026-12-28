@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="444" viewBox="0 0 440 444" role="img" aria-labelledby="title desc">
+<title id="title">ReadmeOS 98 - Mikhail Bovt</title><desc id="desc">AI Engineer / Data Scientist / Independent Researcher</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="440" height="444" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="16" width="416" height="372" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 387V16H427" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 387H427V16" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 386V17H426" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 386H426V17" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="19" width="410" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 23) scale(0.5625)" shape-rendering="crispEdges">
+<rect x="2" y="1" width="27" height="23" fill="#111111" shape-rendering="crispEdges" />
+<rect x="3" y="2" width="25" height="21" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M3 22V2H27" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 22H27V2" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21V3H26" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21H26V3" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="6" y="5" width="19" height="14" fill="#082a41" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<path d="M8 16L12 12L15 15L19 8L23 10" fill="none" stroke="#5affc4" stroke-width="2" />
+<rect x="13" y="24" width="7" height="3" fill="#808080" shape-rendering="crispEdges" />
+<rect x="7" y="27" width="19" height="4" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M7 30V27H25" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M7 30H25V27" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29V28H24" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29H24V28" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+</g>
+<text x="45" y="39" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >System Properties</text>
+<rect x="356" y="23" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M356 40V23H375" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M356 40H375V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 39V24H374" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 39H374V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="361" y="35" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="378" y="23" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M378 40V23H397" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M378 40H397V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 39V24H396" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 39H396V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="383" y="27" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="383" y="27" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="400" y="23" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M400 40V23H419" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M400 40H419V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 39V24H418" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 39H418V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M406 27l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<rect x="27" y="59" width="92" height="30" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M27 88V59H118" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M27 88H118V59" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 87V60H117" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 87H117V60" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="73.0" y="80.0" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" xml:space="preserve" >General</text>
+<rect x="119" y="61" width="98" height="28" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M119 88V61H216" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M119 88H216V61" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M120 87V62H215" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M120 87H215V62" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="168.0" y="81.0" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" xml:space="preserve" >Research</text>
+<rect x="217" y="61" width="78" height="28" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M217 88V61H294" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M217 88H294V61" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M218 87V62H293" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M218 87H293V62" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="256.0" y="81.0" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" xml:space="preserve" >About</text>
+<path d="M26 90H412" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<g transform="translate(36 111) scale(2.0625)" shape-rendering="crispEdges">
+<rect x="2" y="1" width="27" height="23" fill="#111111" shape-rendering="crispEdges" />
+<rect x="3" y="2" width="25" height="21" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M3 22V2H27" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 22H27V2" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21V3H26" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21H26V3" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="6" y="5" width="19" height="14" fill="#082a41" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<path d="M8 16L12 12L15 15L19 8L23 10" fill="none" stroke="#5affc4" stroke-width="2" />
+<rect x="13" y="24" width="7" height="3" fill="#808080" shape-rendering="crispEdges" />
+<rect x="7" y="27" width="19" height="4" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M7 30V27H25" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M7 30H25V27" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29V28H24" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29H24V28" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+</g>
+<text x="120" y="138" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" xml:space="preserve" >ReadmeOS</text>
+<text x="121" y="161" fill="#444444" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >98 / RESEARCH EDITION</text>
+<text x="36" y="202" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" xml:space="preserve" >Mikhail Bovt</text>
+<text x="37" y="229" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >AI Engineer / Data Scientist / Independent</text>
+<text x="37" y="252" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >Researcher</text>
+<text x="37" y="286" fill="#393939" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >I build memory architectures, research tools and</text>
+<text x="37" y="308" fill="#393939" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >practical AI systems.</text>
+<rect x="29" y="342" width="382" height="28" fill="#ffffff" shape-rendering="crispEdges" />
+<path d="M29 369V342H410" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 369H410V342" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 368V343H409" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 368H409V343" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="41" y="353" width="8" height="8" fill="#00843d" shape-rendering="crispEdges" />
+<text x="57" y="361" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Open to research &amp; engineering opportunities</text>
+<rect x="0" y="405" width="440" height="39" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M0 443V405H439" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M0 443H439V405" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M1 442V406H438" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M1 442H438V406" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="5" y="410" width="91" height="29" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M5 438V410H95" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M5 438H95V410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M6 437V411H94" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M6 437H94V411" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<g transform="translate(13 414) scale(0.625)" shape-rendering="crispEdges">
+<rect x="1" y="2" width="13" height="10" fill="#111111" shape-rendering="crispEdges" />
+<rect x="2" y="3" width="11" height="8" fill="#143a91" shape-rendering="crispEdges" />
+<rect x="3" y="4" width="8" height="1" fill="#ffffff" shape-rendering="crispEdges" opacity=".55"/>
+<rect x="17" y="5" width="13" height="10" fill="#111111" shape-rendering="crispEdges" />
+<rect x="18" y="6" width="11" height="8" fill="#006f67" shape-rendering="crispEdges" />
+<rect x="19" y="7" width="8" height="1" fill="#ffffff" shape-rendering="crispEdges" opacity=".55"/>
+<rect x="1" y="18" width="13" height="10" fill="#111111" shape-rendering="crispEdges" />
+<rect x="2" y="19" width="11" height="8" fill="#00a9a1" shape-rendering="crispEdges" />
+<rect x="3" y="20" width="8" height="1" fill="#ffffff" shape-rendering="crispEdges" opacity=".55"/>
+<rect x="17" y="21" width="13" height="10" fill="#111111" shape-rendering="crispEdges" />
+<rect x="18" y="22" width="11" height="8" fill="#f0ca5a" shape-rendering="crispEdges" />
+<rect x="19" y="23" width="8" height="1" fill="#ffffff" shape-rendering="crispEdges" opacity=".55"/>
+</g>
+<text x="39" y="430.5" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >Start</text>
+<path d="M103 412L103 436" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="111" y="410" width="208" height="29" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M111 438V410H318" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M111 438H318V410" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M112 437V411H317" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M112 437H317V411" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<g transform="translate(119 414) scale(0.625)" shape-rendering="crispEdges">
+<rect x="2" y="1" width="27" height="23" fill="#111111" shape-rendering="crispEdges" />
+<rect x="3" y="2" width="25" height="21" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M3 22V2H27" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 22H27V2" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21V3H26" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21H26V3" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="6" y="5" width="19" height="14" fill="#082a41" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<path d="M8 16L12 12L15 15L19 8L23 10" fill="none" stroke="#5affc4" stroke-width="2" />
+<rect x="13" y="24" width="7" height="3" fill="#808080" shape-rendering="crispEdges" />
+<rect x="7" y="27" width="19" height="4" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M7 30V27H25" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M7 30H25V27" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29V28H24" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29H24V28" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+</g>
+<text x="145" y="430.5" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >ReadmeOS 98</text>
+<rect x="336" y="411" width="98" height="27" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M336 437V411H433" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M336 437H433V411" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M337 436V412H432" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M337 436H432V412" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<g transform="translate(342 415) scale(0.59375)" shape-rendering="crispEdges">
+<rect x="9" y="1" width="14" height="13" fill="#111111" shape-rendering="crispEdges" />
+<rect x="11" y="3" width="10" height="8" fill="#68d3da" shape-rendering="crispEdges" />
+<rect x="14" y="14" width="4" height="4" fill="#808080" shape-rendering="crispEdges" />
+<path d="M4 22V18H28V22M16 18V25" fill="none" stroke="#111111" stroke-width="2" />
+<rect x="0" y="23" width="8" height="8" fill="#cad9ef" shape-rendering="crispEdges" />
+<path d="M0 30V23H7" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M0 30H7V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M1 29V24H6" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M1 29H6V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="2" y="25" width="4" height="3" fill="#000080" shape-rendering="crispEdges" />
+<rect x="12" y="23" width="8" height="8" fill="#cad9ef" shape-rendering="crispEdges" />
+<path d="M12 30V23H19" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 30H19V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 29V24H18" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 29H18V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="14" y="25" width="4" height="3" fill="#000080" shape-rendering="crispEdges" />
+<rect x="24" y="23" width="8" height="8" fill="#cad9ef" shape-rendering="crispEdges" />
+<path d="M24 30V23H31" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M24 30H31V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 29V24H30" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 29H30V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="26" y="25" width="4" height="3" fill="#000080" shape-rendering="crispEdges" />
+</g>
+<text x="405" y="430" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve" >v1.0</text>
+</svg>

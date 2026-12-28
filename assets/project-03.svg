@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" role="img" aria-labelledby="title desc">
+<title id="title">StillWatch</title><desc id="desc">Camera event monitoring in Rust, with desktop and mobile companions.</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="160" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="8" width="936" height="144" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 151V8H947" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 151H947V8" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 150V9H946" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 150H946V9" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="11" width="930" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 15) scale(0.5625)" shape-rendering="crispEdges">
+<rect x="2" y="7" width="28" height="20" fill="#78839a" shape-rendering="crispEdges" />
+<path d="M2 26V7H29" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M2 26H29V7" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 25V8H28" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 25H28V8" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="7" y="4" width="9" height="3" fill="#383c4f" shape-rendering="crispEdges" />
+<rect x="5" y="11" width="5" height="4" fill="#b7fff1" shape-rendering="crispEdges" />
+<rect x="13" y="10" width="13" height="13" fill="#111111" shape-rendering="crispEdges" />
+<rect x="15" y="12" width="9" height="9" fill="#007f9a" shape-rendering="crispEdges" />
+<rect x="17" y="14" width="5" height="5" fill="#b1f6ff" shape-rendering="crispEdges" />
+<rect x="27" y="10" width="2" height="2" fill="#85ff58" shape-rendering="crispEdges" />
+</g>
+<text x="45" y="31" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >StillWatch - Project Properties</text>
+<rect x="876" y="15" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M876 32V15H895" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M876 32H895V15" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M877 31V16H894" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M877 31H894V16" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="881" y="27" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="898" y="15" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M898 32V15H917" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M898 32H917V15" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M899 31V16H916" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M899 31H916V16" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="903" y="19" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="903" y="19" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="920" y="15" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M920 32V15H939" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M920 32H939V15" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M921 31V16H938" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M921 31H938V16" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M926 19l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<rect x="24" y="50" width="912" height="90" fill="#ffffff" shape-rendering="crispEdges" />
+<path d="M24 139V50H935" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M24 139H935V50" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 138V51H934" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 138H934V51" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<g transform="translate(41 69) scale(1.5)" shape-rendering="crispEdges">
+<rect x="2" y="7" width="28" height="20" fill="#78839a" shape-rendering="crispEdges" />
+<path d="M2 26V7H29" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M2 26H29V7" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 25V8H28" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 25H28V8" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="7" y="4" width="9" height="3" fill="#383c4f" shape-rendering="crispEdges" />
+<rect x="5" y="11" width="5" height="4" fill="#b7fff1" shape-rendering="crispEdges" />
+<rect x="13" y="10" width="13" height="13" fill="#111111" shape-rendering="crispEdges" />
+<rect x="15" y="12" width="9" height="9" fill="#007f9a" shape-rendering="crispEdges" />
+<rect x="17" y="14" width="5" height="5" fill="#b1f6ff" shape-rendering="crispEdges" />
+<rect x="27" y="10" width="2" height="2" fill="#85ff58" shape-rendering="crispEdges" />
+</g>
+<text x="110" y="84" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" xml:space="preserve" >StillWatch</text>
+<text x="111" y="108" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Local-first computer vision</text>
+<path d="M366 64L366 126" fill="none" stroke="#d4d4d4" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="389" y="83" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >Camera event monitoring in Rust, with desktop and mobile</text>
+<text x="389" y="106" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >companions.</text>
+<text x="389" y="129" fill="#4d5258" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve" >Rust / ONNX / Local inference</text>
+<rect x="857" y="76" width="65" height="29" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M857 104V76H921" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M857 104H921V76" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M858 103V77H920" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M858 103H920V77" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="889.5" y="96.5" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" xml:space="preserve" >Open</text>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="594" viewBox="0 0 440 594" role="img" aria-labelledby="title desc">
+<title id="title">System Monitor</title><desc id="desc">Real GitHub activity. Snapshot: 28 Dec 2026</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="440" height="594" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="10" width="416" height="574" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 583V10H427" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 583H427V10" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 582V11H426" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 582H426V11" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="13" width="410" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 17) scale(0.5625)" shape-rendering="crispEdges">
+<rect x="2" y="1" width="27" height="23" fill="#111111" shape-rendering="crispEdges" />
+<rect x="3" y="2" width="25" height="21" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M3 22V2H27" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M3 22H27V2" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21V3H26" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M4 21H26V3" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="6" y="5" width="19" height="14" fill="#082a41" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<path d="M8 16L12 12L15 15L19 8L23 10" fill="none" stroke="#5affc4" stroke-width="2" />
+<rect x="13" y="24" width="7" height="3" fill="#808080" shape-rendering="crispEdges" />
+<rect x="7" y="27" width="19" height="4" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M7 30V27H25" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M7 30H25V27" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29V28H24" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M8 29H24V28" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+</g>
+<text x="45" y="33" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >System Monitor</text>
+<rect x="356" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M356 34V17H375" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M356 34H375V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 33V18H374" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 33H374V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="361" y="29" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="378" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M378 34V17H397" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M378 34H397V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 33V18H396" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 33H396V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="383" y="21" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="383" y="21" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="400" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M400 34V17H419" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M400 34H419V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 33V18H418" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 33H418V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M406 21l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<text x="27" y="61" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >File    Options    View    Help</text>
+<path d="M17 69H422" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M17 70H422" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="17" y="557" width="406" height="22" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M17 578V557H422" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M17 578H422V557" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M18 577V558H421" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M18 577H421V558" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="25" y="573" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Snapshot: 28 Dec 2026   |   github.com/mikhailbovt</text>
+<rect x="28" y="81" width="117" height="29" fill="#dfdfdf" shape-rendering="crispEdges" />
+<path d="M28 109V81H144" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 109H144V81" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 108V82H143" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 108H143V82" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="86.5" y="101.5" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" xml:space="preserve" >Performance</text>
+<rect x="145" y="83" width="100" height="27" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M145 109V83H244" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M145 109H244V83" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M146 108V84H243" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M146 108H243V84" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="195.0" y="102.5" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" xml:space="preserve" >Activity</text>
+<rect x="28" y="128" width="190" height="74" fill="#07130d" shape-rendering="crispEdges" />
+<path d="M28 201V128H217" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 201H217V128" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 200V129H216" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 200H216V129" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="40" y="162" fill="#49ff7a" font-family="&#x27;Courier New&#x27;, monospace" font-size="29" font-weight="700" text-anchor="start" xml:space="preserve" >1,047</text>
+<text x="40" y="187" fill="#c6d2c8" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Contributions</text>
+<rect x="222" y="128" width="190" height="74" fill="#07130d" shape-rendering="crispEdges" />
+<path d="M222 201V128H411" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M222 201H411V128" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M223 200V129H410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M223 200H410V129" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="234" y="162" fill="#49ff7a" font-family="&#x27;Courier New&#x27;, monospace" font-size="29" font-weight="700" text-anchor="start" xml:space="preserve" >12</text>
+<text x="234" y="187" fill="#c6d2c8" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Public repositories</text>
+<rect x="28" y="211" width="190" height="74" fill="#07130d" shape-rendering="crispEdges" />
+<path d="M28 284V211H217" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 284H217V211" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 283V212H216" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 283H216V212" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="40" y="245" fill="#49ff7a" font-family="&#x27;Courier New&#x27;, monospace" font-size="29" font-weight="700" text-anchor="start" xml:space="preserve" >10</text>
+<text x="40" y="270" fill="#c6d2c8" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Stars received</text>
+<rect x="222" y="211" width="190" height="74" fill="#07130d" shape-rendering="crispEdges" />
+<path d="M222 284V211H411" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M222 284H411V211" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M223 283V212H410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M223 283H410V212" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="234" y="245" fill="#49ff7a" font-family="&#x27;Courier New&#x27;, monospace" font-size="29" font-weight="700" text-anchor="start" xml:space="preserve" >11</text>
+<text x="234" y="270" fill="#c6d2c8" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Followers</text>
+<text x="28" y="316" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" xml:space="preserve" >Daily contributions / last 90 days</text>
+<rect x="28" y="328" width="384" height="139" fill="#07130d" shape-rendering="crispEdges" />
+<path d="M28 466V328H411" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M28 466H411V328" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 465V329H410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M29 465H410V329" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 330L30 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M54 330L54 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M78 330L78 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M102 330L102 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M126 330L126 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M150 330L150 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M174 330L174 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M198 330L198 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M222 330L222 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M246 330L246 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M270 330L270 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M294 330L294 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M318 330L318 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M342 330L342 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M366 330L366 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M390 330L390 464" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 330H409" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 354H409" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 378H409" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 402H409" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 426H409" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M30 450H409" fill="none" stroke="#15482a" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M35.00 448.33 L39.16 458.00 L43.31 458.00 L47.47 457.03 L51.63 452.20 L55.79 458.00 L59.94 458.00 L64.10 456.07 L68.26 458.00 L72.42 444.47 L76.57 457.03 L80.73 458.00 L84.89 430.93 L89.04 456.07 L93.20 451.23 L97.36 440.60 L101.52 435.77 L105.67 443.50 L109.83 458.00 L113.99 458.00 L118.15 458.00 L122.30 458.00 L126.46 458.00 L130.62 456.07 L134.78 452.20 L138.93 457.03 L143.09 454.13 L147.25 456.07 L151.40 452.20 L155.56 458.00 L159.72 458.00 L163.88 458.00 L168.03 457.03 L172.19 456.07 L176.35 456.07 L180.51 458.00 L184.66 457.03 L188.82 458.00 L192.98 458.00 L197.13 458.00 L201.29 458.00 L205.45 458.00 L209.61 458.00 L213.76 458.00 L217.92 444.47 L222.08 397.10 L226.24 400.00 L230.39 416.43 L234.55 450.27 L238.71 440.60 L242.87 458.00 L247.02 447.37 L251.18 415.47 L255.34 449.30 L259.49 458.00 L263.65 458.00 L267.81 458.00 L271.97 450.27 L276.12 458.00 L280.28 458.00 L284.44 457.03 L288.60 458.00 L292.75 458.00 L296.91 458.00 L301.07 458.00 L305.22 458.00 L309.38 458.00 L313.54 447.37 L317.70 443.50 L321.85 458.00 L326.01 458.00 L330.17 458.00 L334.33 448.33 L338.48 342.00 L342.64 393.23 L346.80 457.03 L350.96 458.00 L355.11 458.00 L359.27 458.00 L363.43 458.00 L367.58 458.00 L371.74 454.13 L375.90 458.00 L380.06 458.00 L384.21 458.00 L388.37 458.00 L392.53 458.00 L396.69 458.00 L400.84 451.23 L405.00 457.03L405 459L35 459Z" fill="#11a64a" opacity=".16"/>
+<path d="M35.00 448.33 L39.16 458.00 L43.31 458.00 L47.47 457.03 L51.63 452.20 L55.79 458.00 L59.94 458.00 L64.10 456.07 L68.26 458.00 L72.42 444.47 L76.57 457.03 L80.73 458.00 L84.89 430.93 L89.04 456.07 L93.20 451.23 L97.36 440.60 L101.52 435.77 L105.67 443.50 L109.83 458.00 L113.99 458.00 L118.15 458.00 L122.30 458.00 L126.46 458.00 L130.62 456.07 L134.78 452.20 L138.93 457.03 L143.09 454.13 L147.25 456.07 L151.40 452.20 L155.56 458.00 L159.72 458.00 L163.88 458.00 L168.03 457.03 L172.19 456.07 L176.35 456.07 L180.51 458.00 L184.66 457.03 L188.82 458.00 L192.98 458.00 L197.13 458.00 L201.29 458.00 L205.45 458.00 L209.61 458.00 L213.76 458.00 L217.92 444.47 L222.08 397.10 L226.24 400.00 L230.39 416.43 L234.55 450.27 L238.71 440.60 L242.87 458.00 L247.02 447.37 L251.18 415.47 L255.34 449.30 L259.49 458.00 L263.65 458.00 L267.81 458.00 L271.97 450.27 L276.12 458.00 L280.28 458.00 L284.44 457.03 L288.60 458.00 L292.75 458.00 L296.91 458.00 L301.07 458.00 L305.22 458.00 L309.38 458.00 L313.54 447.37 L317.70 443.50 L321.85 458.00 L326.01 458.00 L330.17 458.00 L334.33 448.33 L338.48 342.00 L342.64 393.23 L346.80 457.03 L350.96 458.00 L355.11 458.00 L359.27 458.00 L363.43 458.00 L367.58 458.00 L371.74 454.13 L375.90 458.00 L380.06 458.00 L384.21 458.00 L388.37 458.00 L392.53 458.00 L396.69 458.00 L400.84 451.23 L405.00 457.03" fill="none" stroke="#3cff73" stroke-width="2" />
+<text x="38" y="346" fill="#83c994" font-family="&#x27;Courier New&#x27;, monospace" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >PEAK 120</text>
+<text x="28" y="495" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" xml:space="preserve" >Current streak</text>
+<text x="411" y="495" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" xml:space="preserve" >2 days</text>
+<text x="28" y="520" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" xml:space="preserve" >Longest in this period</text>
+<text x="411" y="520" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" xml:space="preserve" >7 days</text>
+<text x="28" y="544" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve" >Activity includes GitHub contribution types.</text>
+</svg>

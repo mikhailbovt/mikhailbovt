@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="234" viewBox="0 0 440 234" role="img" aria-labelledby="title desc">
+<title id="title">EvoGenesis</title><desc id="desc">Reconstructing damaged protein-coding genes with biological constraints.</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="440" height="234" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="8" width="416" height="218" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 225V8H427" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 225H427V8" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 224V9H426" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 224H426V9" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="11" width="410" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 15) scale(0.5625)" shape-rendering="crispEdges">
+<path d="M7 1C7 10 25 10 25 17S7 24 7 31M25 1C25 10 7 10 7 17S25 24 25 31" fill="none" stroke="#112e8c" stroke-width="3" />
+<rect x="9" y="3" width="7" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="3" width="7" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="12" y="8" width="4" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="8" width="4" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="10" y="13" width="6" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="13" width="6" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="8" y="18" width="8" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="18" width="8" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="11" y="23" width="5" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="23" width="5" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="10" y="28" width="6" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="28" width="6" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+</g>
+<text x="45" y="31" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >EvoGenesis - Project Properties</text>
+<rect x="356" y="15" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M356 32V15H375" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M356 32H375V15" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 31V16H374" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M357 31H374V16" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="361" y="27" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="378" y="15" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M378 32V15H397" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M378 32H397V15" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 31V16H396" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M379 31H396V16" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="383" y="19" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="383" y="19" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="400" y="15" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M400 32V15H419" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M400 32H419V15" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 31V16H418" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M401 31H418V16" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M406 19l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<rect x="24" y="50" width="392" height="164" fill="#ffffff" shape-rendering="crispEdges" />
+<path d="M24 213V50H415" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M24 213H415V50" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 212V51H414" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 212H414V51" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<g transform="translate(40 69) scale(1.25)" shape-rendering="crispEdges">
+<path d="M7 1C7 10 25 10 25 17S7 24 7 31M25 1C25 10 7 10 7 17S25 24 25 31" fill="none" stroke="#112e8c" stroke-width="3" />
+<rect x="9" y="3" width="7" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="3" width="7" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="12" y="8" width="4" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="8" width="4" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="10" y="13" width="6" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="13" width="6" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="8" y="18" width="8" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="18" width="8" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="11" y="23" width="5" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="23" width="5" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+<rect x="10" y="28" width="6" height="2" fill="#38c7b5" shape-rendering="crispEdges" />
+<rect x="16" y="28" width="6" height="2" fill="#e4aa2b" shape-rendering="crispEdges" />
+</g>
+<text x="96" y="86" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" xml:space="preserve" >EvoGenesis</text>
+<text x="96" y="109" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Computational biology</text>
+<text x="40" y="142" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >Reconstructing damaged protein-coding genes</text>
+<text x="40" y="164" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" xml:space="preserve" >with biological constraints.</text>
+<text x="40" y="203" fill="#4d5258" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve" >Genomics / Reconstruction / Research</text>
+<text x="401" y="203" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" xml:space="preserve" >Open &gt;</text>
+</svg>

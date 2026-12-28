@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readmeos"
+version = "1.0.0"
+description = "A dependency-free Windows 98 inspired GitHub profile generator"
+readme = "docs/READMEOS.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Mikhail Bovt"}]
+dependencies = []
+keywords = ["github", "readme", "profile", "retro", "svg"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+readmeos = "readmeos.cli:main"
+
+[tool.setuptools]
+packages = ["readmeos"]
+

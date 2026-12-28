@@ -1,0 +1,34 @@
+{
+  "username": "octocat",
+  "name": "Your Name",
+  "role": "Software Engineer",
+  "bio": [
+    "I build useful software.",
+    "Add a short, specific line about your work."
+  ],
+  "location": "Earth",
+  "status": "System ready.",
+  "theme": "classic",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/octocat",
+      "icon": "network"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Hello World",
+      "subtitle": "Your project category",
+      "description": "Explain what your project does and why it is useful.",
+      "url": "https://github.com/octocat/Hello-World",
+      "icon": "folder",
+      "tags": ["Open source"]
+    }
+  ],
+  "stack": [
+    {"name": "Languages", "items": ["Python", "TypeScript"]},
+    {"name": "Tools", "items": ["Git", "Docker"]}
+  ]
+}
+

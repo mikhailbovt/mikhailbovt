@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img" aria-labelledby="title desc">
+<title id="title">Network Neighbourhood</title><desc id="desc">Find me on the network. Select a destination below.</desc>
+<defs><linearGradient id="titlebar"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="100" fill="#008080" shape-rendering="crispEdges" />
+<rect x="12" y="10" width="936" height="80" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M12 89V10H947" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 89H947V10" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 88V11H946" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 88H946V11" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="15" y="13" width="930" height="27" fill="url(#titlebar)" shape-rendering="crispEdges" />
+<g transform="translate(20 17) scale(0.5625)" shape-rendering="crispEdges">
+<rect x="9" y="1" width="14" height="13" fill="#111111" shape-rendering="crispEdges" />
+<rect x="11" y="3" width="10" height="8" fill="#68d3da" shape-rendering="crispEdges" />
+<rect x="14" y="14" width="4" height="4" fill="#808080" shape-rendering="crispEdges" />
+<path d="M4 22V18H28V22M16 18V25" fill="none" stroke="#111111" stroke-width="2" />
+<rect x="0" y="23" width="8" height="8" fill="#cad9ef" shape-rendering="crispEdges" />
+<path d="M0 30V23H7" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M0 30H7V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M1 29V24H6" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M1 29H6V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="2" y="25" width="4" height="3" fill="#000080" shape-rendering="crispEdges" />
+<rect x="12" y="23" width="8" height="8" fill="#cad9ef" shape-rendering="crispEdges" />
+<path d="M12 30V23H19" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M12 30H19V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 29V24H18" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M13 29H18V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="14" y="25" width="4" height="3" fill="#000080" shape-rendering="crispEdges" />
+<rect x="24" y="23" width="8" height="8" fill="#cad9ef" shape-rendering="crispEdges" />
+<path d="M24 30V23H31" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M24 30H31V23" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 29V24H30" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M25 29H30V24" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="26" y="25" width="4" height="3" fill="#000080" shape-rendering="crispEdges" />
+</g>
+<text x="45" y="33" fill="#ffffff" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" xml:space="preserve" >Network Neighbourhood</text>
+<rect x="876" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M876 34V17H895" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M876 34H895V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M877 33V18H894" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M877 33H894V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="881" y="29" width="9" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="898" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M898 34V17H917" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M898 34H917V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M899 33V18H916" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M899 33H916V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="903" y="21" width="10" height="9" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges" />
+<rect x="903" y="21" width="10" height="2" fill="#111111" shape-rendering="crispEdges" />
+<rect x="920" y="17" width="20" height="18" fill="#c0c0c0" shape-rendering="crispEdges" />
+<path d="M920 34V17H939" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M920 34H939V17" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M921 33V18H938" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M921 33H938V18" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M926 21l8 8m0 -8l-8 8" fill="none" stroke="#111111" stroke-width="2" shape-rendering="crispEdges"/>
+<text x="28" y="74" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve" >Find me on the network. Select a destination below.</text>
+</svg>
