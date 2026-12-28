@@ -6,9 +6,9 @@
 </picture>
 
 <p align="center">
-<a href="#projects"><img src="assets/nav-projects.svg" width="160" alt="Projects"></a>
-<a href="#statistics"><img src="assets/nav-statistics.svg" width="160" alt="Statistics"></a>
-<a href="#connect"><img src="assets/nav-connect.svg" width="160" alt="Connect"></a>
+<a href="#user-content-projects"><img src="assets/nav-projects.svg" width="160" alt="Projects"></a>
+<a href="#user-content-statistics"><img src="assets/nav-statistics.svg" width="160" alt="Statistics"></a>
+<a href="#user-content-connect"><img src="assets/nav-connect.svg" width="160" alt="Connect"></a>
 </p>
 
 ## Projects
