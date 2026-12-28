@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "username": "mikhailbovt",
-  "fetched_at": "2026-12-28T13:18:55.439705+00:00",
+  "fetched_at": "2026-12-28T13:29:03.722346Z",
   "source": "github",
   "profile": {
     "name": "Mikhail Bovt",
-    "bio": null,
+    "bio": "",
     "url": "https://github.com/mikhailbovt",
     "avatar_url": "https://avatars.githubusercontent.com/u/225219582?v=4",
     "followers": 11,
@@ -14,15 +14,15 @@
   },
   "repositories": [
     {
-      "name": "stillwatch",
-      "url": "https://github.com/mikhailbovt/stillwatch",
-      "description": "Video event triage for human review. CPU inference, retained context and a Python SDK.",
-      "language": "Python",
-      "stars": 3,
-      "forks": 1,
+      "name": "CoCodeOp",
+      "url": "https://github.com/mikhailbovt/CoCodeOp",
+      "description": "Self-hosted coordination for AI coding teams across owners, with MCP, local runners, and permissioned shared checkouts.",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
       "archived": false,
       "fork": false,
-      "updated_at": "2026-10-19T12:50:11Z"
+      "updated_at": "2026-11-17T14:41:59Z"
     },
     {
       "name": "Contour3D",
@@ -58,15 +58,48 @@
       "updated_at": "2026-12-27T15:08:40Z"
     },
     {
-      "name": "CoCodeOp",
-      "url": "https://github.com/mikhailbovt/CoCodeOp",
-      "description": "Self-hosted coordination for AI coding teams across owners, with MCP, local runners, and permissioned shared checkouts.",
-      "language": "Rust",
-      "stars": 1,
+      "name": "mikhailbovt",
+      "url": "https://github.com/mikhailbovt/mikhailbovt",
+      "description": "Well, hello there!",
+      "language": "Python",
+      "stars": 0,
       "forks": 0,
       "archived": false,
       "fork": false,
-      "updated_at": "2026-11-17T14:41:59Z"
+      "updated_at": "2026-12-28T13:28:37Z"
+    },
+    {
+      "name": "r-example",
+      "url": "https://github.com/mikhailbovt/r-example",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "fork": false,
+      "updated_at": "2025-11-28T03:14:38Z"
+    },
+    {
+      "name": "roboflow-python",
+      "url": "https://github.com/mikhailbovt/roboflow-python",
+      "description": "The official Roboflow Python package. Manage your datasets, models, and deployments. Roboflow has everything you need to build a computer vision application.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "fork": true,
+      "updated_at": "2026-11-01T21:09:24Z"
+    },
+    {
+      "name": "stillwatch",
+      "url": "https://github.com/mikhailbovt/stillwatch",
+      "description": "Video event triage for human review. CPU inference, retained context and a Python SDK.",
+      "language": "Python",
+      "stars": 3,
+      "forks": 1,
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-10-19T12:50:11Z"
     },
     {
       "name": "StillWatch-Next",
@@ -80,39 +113,6 @@
       "updated_at": "2026-11-26T10:55:53Z"
     },
     {
-      "name": "mikhailbovt",
-      "url": "https://github.com/mikhailbovt/mikhailbovt",
-      "description": "Well, hello there!",
-      "language": null,
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "fork": false,
-      "updated_at": "2026-11-02T20:51:46Z"
-    },
-    {
-      "name": "xtool",
-      "url": "https://github.com/mikhailbovt/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "language": "Swift",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "fork": true,
-      "updated_at": "2026-07-31T12:05:34Z"
-    },
-    {
-      "name": "r-example",
-      "url": "https://github.com/mikhailbovt/r-example",
-      "description": null,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "fork": false,
-      "updated_at": "2025-11-28T03:14:38Z"
-    },
-    {
       "name": "Vortex",
       "url": "https://github.com/mikhailbovt/Vortex",
       "description": "Vortex Development",
@@ -124,15 +124,15 @@
       "updated_at": "2026-09-10T10:01:29Z"
     },
     {
-      "name": "roboflow-python",
-      "url": "https://github.com/mikhailbovt/roboflow-python",
-      "description": "The official Roboflow Python package. Manage your datasets, models, and deployments. Roboflow has everything you need to build a computer vision application.",
-      "language": null,
+      "name": "xtool",
+      "url": "https://github.com/mikhailbovt/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
       "stars": 0,
       "forks": 0,
       "archived": false,
       "fork": true,
-      "updated_at": "2026-11-01T21:09:24Z"
+      "updated_at": "2026-07-31T12:05:34Z"
     },
     {
       "name": "zsign",
@@ -152,10 +152,113 @@
     "followers": 11,
     "following": 11
   },
-  "languages": [],
+  "totals_scope": "All public repositories owned by the user, including forks and archives",
+  "languages": [
+    {
+      "name": "Rust",
+      "bytes": 3333707,
+      "percent": 40.95
+    },
+    {
+      "name": "Python",
+      "bytes": 2568020,
+      "percent": 31.54
+    },
+    {
+      "name": "HTML",
+      "bytes": 1081785,
+      "percent": 13.29
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 314358,
+      "percent": 3.86
+    },
+    {
+      "name": "Dart",
+      "bytes": 281006,
+      "percent": 3.45
+    },
+    {
+      "name": "Go",
+      "bytes": 236518,
+      "percent": 2.91
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 114573,
+      "percent": 1.41
+    },
+    {
+      "name": "CSS",
+      "bytes": 74465,
+      "percent": 0.91
+    },
+    {
+      "name": "Shell",
+      "bytes": 26167,
+      "percent": 0.32
+    },
+    {
+      "name": "C++",
+      "bytes": 26161,
+      "percent": 0.32
+    },
+    {
+      "name": "CMake",
+      "bytes": 19987,
+      "percent": 0.25
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 16158,
+      "percent": 0.2
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 14549,
+      "percent": 0.18
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 11983,
+      "percent": 0.15
+    },
+    {
+      "name": "Swift",
+      "bytes": 11530,
+      "percent": 0.14
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 6706,
+      "percent": 0.08
+    },
+    {
+      "name": "Makefile",
+      "bytes": 1765,
+      "percent": 0.02
+    },
+    {
+      "name": "C",
+      "bytes": 1488,
+      "percent": 0.02
+    },
+    {
+      "name": "Objective-C",
+      "bytes": 38,
+      "percent": 0.0
+    }
+  ],
+  "language_scope": "Bytes in public owned repositories, excluding forks and archived repositories",
+  "language_coverage": {
+    "eligible_repositories": 8,
+    "measured_repositories": 8,
+    "complete": true
+  },
   "contributions": {
     "available": true,
-    "total": 1047,
+    "total": 1048,
     "from": "2025-12-28",
     "to": "2026-12-28",
     "days": [
@@ -1986,7 +2089,7 @@
       },
       {
         "date": "2026-12-28",
-        "count": 1,
+        "count": 2,
         "level": 1
       }
     ],
@@ -1996,20 +2099,5 @@
     "source": "github_public_profile",
     "scope": "public_profile"
   },
-  "warnings": [
-    "Language-byte totals were unavailable when this public snapshot was collected."
-  ],
-  "provenance": {
-    "profile": "https://github.com/mikhailbovt",
-    "repositories": "GitHub connector repository search, public-only, plus public repository metadata",
-    "calendar": "https://github.com/users/mikhailbovt/contributions",
-    "languages": "unavailable"
-  },
-  "language_scope": "Bytes in public owned repositories, excluding forks and archived repositories",
-  "language_coverage": {
-    "eligible_repositories": 8,
-    "measured_repositories": 0,
-    "complete": false
-  },
-  "totals_scope": "All public repositories owned by the user, including forks and archives"
+  "warnings": []
 }
