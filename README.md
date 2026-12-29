@@ -50,7 +50,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/monitor-mobile.svg">
-  <img src="assets/monitor.svg" width="100%" alt="System Monitor — real GitHub activity; Snapshot: 28 Dec 2026">
+  <img src="assets/monitor.svg" width="100%" alt="System Monitor — real GitHub activity; Snapshot: 29 Dec 2026">
 </picture>
 
 <picture>
@@ -112,9 +112,9 @@ I build memory architectures, research tools and practical AI systems.
 | Current streak | 2 |
 | Longest streak in the displayed period | 7 |
 
-Snapshot: 28 Dec 2026.
+Snapshot: 29 Dec 2026.
 
-Contribution window: 2025-12-28 to 2026-12-28. These are the contribution counts visible on the public GitHub profile; they are not a count of commits alone. Counts can include private activity the account owner has chosen to show in aggregate.
+Contribution window: 2025-12-28 to 2026-12-29. These are the contribution counts visible on the public GitHub profile; they are not a count of commits alone. Counts can include private activity the account owner has chosen to show in aggregate.
 
 Repository and star totals cover public owned repositories. Language statistics exclude forks and archived repositories. A language share measures code volume, not proficiency. If byte totals are unavailable, the card explicitly counts repositories by their main language instead.
 

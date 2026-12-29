@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "mikhailbovt",
-  "fetched_at": "2026-12-28T13:30:59.678582Z",
+  "fetched_at": "2026-12-29T11:19:24.689710Z",
   "source": "github",
   "profile": {
     "name": "Mikhail Bovt",
@@ -161,7 +161,7 @@
     },
     {
       "name": "Python",
-      "bytes": 2568020,
+      "bytes": 2568046,
       "percent": 31.54
     },
     {
@@ -260,7 +260,7 @@
     "available": true,
     "total": 1049,
     "from": "2025-12-28",
-    "to": "2026-12-28",
+    "to": "2026-12-29",
     "days": [
       {
         "date": "2025-12-28",
@@ -2091,6 +2091,11 @@
         "date": "2026-12-28",
         "count": 3,
         "level": 1
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0,
+        "level": 0
       }
     ],
     "current_streak": 2,
