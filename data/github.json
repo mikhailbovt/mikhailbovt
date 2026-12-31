@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "mikhailbovt",
-  "fetched_at": "2026-12-30T10:56:53.959008Z",
+  "fetched_at": "2026-12-31T11:16:34.742746Z",
   "source": "github",
   "profile": {
     "name": "Mikhail Bovt",
@@ -260,7 +260,7 @@
     "available": true,
     "total": 1049,
     "from": "2025-12-28",
-    "to": "2026-12-30",
+    "to": "2026-12-31",
     "days": [
       {
         "date": "2025-12-28",
@@ -2099,6 +2099,11 @@
       },
       {
         "date": "2026-12-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-31",
         "count": 0,
         "level": 0
       }
