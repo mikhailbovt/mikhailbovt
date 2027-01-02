@@ -50,7 +50,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/monitor-mobile.svg">
-  <img src="assets/monitor.svg" width="100%" alt="System Monitor — real GitHub activity; Snapshot: 01 Jan 2027">
+  <img src="assets/monitor.svg" width="100%" alt="System Monitor — real GitHub activity; Snapshot: 02 Jan 2027">
 </picture>
 
 <picture>
@@ -107,14 +107,14 @@ I build memory architectures, research tools and practical AI systems.
 | Public repositories | 12 |
 | Stars received | 10 |
 | Followers | 11 |
-| GitHub contributions | 1,056 |
-| Active days | 113 |
-| Current streak | 2 |
+| GitHub contributions | 1,057 |
+| Active days | 114 |
+| Current streak | 3 |
 | Longest streak in the displayed period | 7 |
 
-Snapshot: 01 Jan 2027.
+Snapshot: 02 Jan 2027.
 
-Contribution window: 2025-12-28 to 2027-01-01. These are the contribution counts visible on the public GitHub profile; they are not a count of commits alone. Counts can include private activity the account owner has chosen to show in aggregate.
+Contribution window: 2025-12-28 to 2027-01-02. These are the contribution counts visible on the public GitHub profile; they are not a count of commits alone. Counts can include private activity the account owner has chosen to show in aggregate.
 
 Repository and star totals cover public owned repositories. Language statistics exclude forks and archived repositories. A language share measures code volume, not proficiency. If byte totals are unavailable, the card explicitly counts repositories by their main language instead.
 

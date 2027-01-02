@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "mikhailbovt",
-  "fetched_at": "2027-01-01T11:26:39.544034Z",
+  "fetched_at": "2027-01-02T10:36:09.414422Z",
   "source": "github",
   "profile": {
     "name": "Mikhail Bovt",
@@ -155,84 +155,84 @@
   "totals_scope": "All public repositories owned by the user, including forks and archives",
   "languages": [
     {
-      "name": "Rust",
-      "bytes": 3333707,
-      "percent": 40.95
+      "name": "Python",
+      "bytes": 3762892,
+      "percent": 40.3
     },
     {
-      "name": "Python",
-      "bytes": 2568046,
-      "percent": 31.54
+      "name": "Rust",
+      "bytes": 3333707,
+      "percent": 35.7
     },
     {
       "name": "HTML",
       "bytes": 1081785,
-      "percent": 13.29
+      "percent": 11.58
     },
     {
       "name": "JavaScript",
       "bytes": 314358,
-      "percent": 3.86
+      "percent": 3.37
     },
     {
       "name": "Dart",
       "bytes": 281006,
-      "percent": 3.45
+      "percent": 3.01
     },
     {
       "name": "Go",
       "bytes": 236518,
-      "percent": 2.91
+      "percent": 2.53
     },
     {
       "name": "TypeScript",
       "bytes": 114573,
-      "percent": 1.41
+      "percent": 1.23
     },
     {
       "name": "CSS",
       "bytes": 74465,
-      "percent": 0.91
+      "percent": 0.8
+    },
+    {
+      "name": "C++",
+      "bytes": 28424,
+      "percent": 0.3
     },
     {
       "name": "Shell",
       "bytes": 26167,
-      "percent": 0.32
-    },
-    {
-      "name": "C++",
-      "bytes": 26161,
-      "percent": 0.32
+      "percent": 0.28
     },
     {
       "name": "CMake",
       "bytes": 19987,
-      "percent": 0.25
+      "percent": 0.21
     },
     {
       "name": "PowerShell",
       "bytes": 16158,
-      "percent": 0.2
+      "percent": 0.17
     },
     {
       "name": "PLpgSQL",
       "bytes": 14549,
-      "percent": 0.18
+      "percent": 0.16
     },
     {
       "name": "Kotlin",
       "bytes": 11983,
-      "percent": 0.15
+      "percent": 0.13
     },
     {
       "name": "Swift",
       "bytes": 11530,
-      "percent": 0.14
+      "percent": 0.12
     },
     {
       "name": "Dockerfile",
       "bytes": 6706,
-      "percent": 0.08
+      "percent": 0.07
     },
     {
       "name": "Makefile",
@@ -258,9 +258,9 @@
   },
   "contributions": {
     "available": true,
-    "total": 1056,
+    "total": 1057,
     "from": "2025-12-28",
-    "to": "2027-01-01",
+    "to": "2027-01-02",
     "days": [
       {
         "date": "2025-12-28",
@@ -2111,11 +2111,16 @@
         "date": "2027-01-01",
         "count": 3,
         "level": 1
+      },
+      {
+        "date": "2027-01-02",
+        "count": 1,
+        "level": 1
       }
     ],
-    "current_streak": 2,
+    "current_streak": 3,
     "longest_streak": 7,
-    "active_days": 113,
+    "active_days": 114,
     "source": "github_public_profile",
     "scope": "public_profile"
   },

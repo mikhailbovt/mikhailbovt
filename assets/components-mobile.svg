@@ -106,30 +106,30 @@
 <path d="M29 596V353H410" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M29 596H410V353" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
 <text x="42" y="377" fill="#000080" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" xml:space="preserve" >Code by language</text>
-<text x="42" y="403" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Rust</text>
+<text x="42" y="403" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Python</text>
 <rect x="150" y="391" width="169" height="14" fill="#e7e7e7" shape-rendering="crispEdges" />
 <path d="M150 404V391H318" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M150 404H318V391" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 403V392H317" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 403H317V392" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
-<rect x="152" y="393" width="68" height="10" fill="#000080" shape-rendering="crispEdges" />
-<text x="398" y="403" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >41.0%</text>
-<text x="42" y="436" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Python</text>
+<rect x="152" y="393" width="66" height="10" fill="#000080" shape-rendering="crispEdges" />
+<text x="398" y="403" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >40.3%</text>
+<text x="42" y="436" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Rust</text>
 <rect x="150" y="424" width="169" height="14" fill="#e7e7e7" shape-rendering="crispEdges" />
 <path d="M150 437V424H318" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M150 437H318V424" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 436V425H317" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 436H317V425" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
-<rect x="152" y="426" width="52" height="10" fill="#008080" shape-rendering="crispEdges" />
-<text x="398" y="436" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >31.5%</text>
+<rect x="152" y="426" width="59" height="10" fill="#008080" shape-rendering="crispEdges" />
+<text x="398" y="436" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >35.7%</text>
 <text x="42" y="469" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >HTML</text>
 <rect x="150" y="457" width="169" height="14" fill="#e7e7e7" shape-rendering="crispEdges" />
 <path d="M150 470V457H318" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M150 470H318V457" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 469V458H317" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 469H317V458" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
-<rect x="152" y="459" width="22" height="10" fill="#3070a8" shape-rendering="crispEdges" />
-<text x="398" y="469" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >13.3%</text>
+<rect x="152" y="459" width="19" height="10" fill="#3070a8" shape-rendering="crispEdges" />
+<text x="398" y="469" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >11.6%</text>
 <text x="42" y="502" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >JavaScript</text>
 <rect x="150" y="490" width="169" height="14" fill="#e7e7e7" shape-rendering="crispEdges" />
 <path d="M150 503V490H318" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
@@ -137,14 +137,14 @@
 <path d="M151 502V491H317" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 502H317V491" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
 <rect x="152" y="492" width="6" height="10" fill="#7c679b" shape-rendering="crispEdges" />
-<text x="398" y="502" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >3.9%</text>
+<text x="398" y="502" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >3.4%</text>
 <text x="42" y="535" fill="#111111" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" xml:space="preserve" >Dart</text>
 <rect x="150" y="523" width="169" height="14" fill="#e7e7e7" shape-rendering="crispEdges" />
 <path d="M150 536V523H318" fill="none" stroke="#808080" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M150 536H318V523" fill="none" stroke="#ffffff" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 535V524H317" fill="none" stroke="#111111" stroke-width="1" shape-rendering="crispEdges"/>
 <path d="M151 535H317V524" fill="none" stroke="#dfdfdf" stroke-width="1" shape-rendering="crispEdges"/>
-<rect x="152" y="525" width="6" height="10" fill="#9b791c" shape-rendering="crispEdges" />
-<text x="398" y="535" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >3.5%</text>
+<rect x="152" y="525" width="5" height="10" fill="#9b791c" shape-rendering="crispEdges" />
+<text x="398" y="535" fill="#444444" font-family="&#x27;Courier New&#x27;, monospace" font-size="12" font-weight="400" text-anchor="end" xml:space="preserve" >3.0%</text>
 <text x="42" y="575" fill="#555555" font-family="Tahoma, Verdana, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" xml:space="preserve" >Measured code bytes / owned, non-fork repos</text>
 </svg>
